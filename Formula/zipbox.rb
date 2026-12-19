@@ -5,21 +5,21 @@
 class Zipbox < Formula
   desc "Drive Zipbox boxes from your terminal"
   homepage "https://zipbox.ai/docs/cli"
-  version "0.7.0"
+  version "0.7.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.0/zipbox_darwin_amd64.tar.gz"
-      sha256 "6249f19e21feb575e6dcbae7dc17fd398c5cd5e7b8f5d6d0b12b945de9b0e8e5"
+      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.1/zipbox_darwin_amd64.tar.gz"
+      sha256 "d800fa9c522163f6e5e2cd61ed00eee685f0f9d7af2dfb21f8fd37e22a80a8f9"
 
       define_method(:install) do
         bin.install "zipbox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.0/zipbox_darwin_arm64.tar.gz"
-      sha256 "cfbce9897b50acfe17a49cd70d3c17503679da2a0efbeb7c7ca104ad9564cd64"
+      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.1/zipbox_darwin_arm64.tar.gz"
+      sha256 "015ccd19979ade96017c9ab7acbf231899d8aceb856d3f504dfce44e40911c94"
 
       define_method(:install) do
         bin.install "zipbox"
@@ -29,15 +29,15 @@ class Zipbox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.0/zipbox_linux_amd64.tar.gz"
-      sha256 "e990e7fdc3876939610d1e4e35dc1a9020712eb4d3e3cfba86a28799d3df1bbc"
+      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.1/zipbox_linux_amd64.tar.gz"
+      sha256 "c5f9aa2b81a74ed232b13b48691761ef35a125c18509574c16b1b55a9dff0763"
       define_method(:install) do
         bin.install "zipbox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.0/zipbox_linux_arm64.tar.gz"
-      sha256 "39473001c91b7f4857a2b67d8449b62680314349391e0e907e25a00b0da0a653"
+      url "https://github.com/tribes-protocol/zipbox-sdks/releases/download/v0.7.1/zipbox_linux_arm64.tar.gz"
+      sha256 "c6bf1b5ff5b90a4d921afc98199ceaaf2cecf1e4f84a1c2724c7d1d00a4e55f4"
       define_method(:install) do
         bin.install "zipbox"
       end
